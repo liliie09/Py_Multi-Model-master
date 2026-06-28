@@ -1,0 +1,8 @@
+*.pth
+*.pt
+*.h5
+*.ckpt
+venv/
+.venv/
+__pycache__/
+weights/
